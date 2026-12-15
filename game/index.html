@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinlight Atelier — Spot the Difference</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #141021;
+    font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  #stage {
+    position: fixed; inset: 0; display: flex;
+    align-items: center; justify-content: center;
+    background:
+      radial-gradient(1100px 620px at 18% -10%, #3a2a5e 0%, rgba(58,42,94,0) 60%),
+      radial-gradient(1000px 600px at 88% 112%, #173f4d 0%, rgba(23,63,77,0) 55%),
+      linear-gradient(160deg, #1b1430 0%, #141021 55%, #0e1622 100%);
+  }
+  canvas {
+    display: block; border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,214,150,.14);
+    cursor: crosshair; touch-action: none; user-select: none; -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720" aria-label="Twinlight Atelier spot the difference game"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
